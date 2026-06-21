@@ -1,0 +1,16 @@
+pub mod signatures;
+pub mod system_scanner;
+pub mod process_scanner;
+pub mod dll_scanner;
+pub mod file_scanner;
+pub mod minecraft_scanner;
+pub mod mod_analyzer;
+pub mod registry_scanner;
+pub mod prefetch_scanner;
+pub mod eventlog_scanner;
+pub mod recent_scanner;
+pub mod network_scanner;
+pub mod dns_scanner;
+pub mod strings_scanner;
+pub mod clipboard_scanner;
+pub mod browser_scanner;

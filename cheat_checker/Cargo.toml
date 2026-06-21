@@ -1,0 +1,32 @@
+[package]
+name = "hideland-anticheat-checker"
+version = "1.0.0"
+authors = ["Santamorera"]
+edition = "2021"
+description = "HideLand AntiCheat Scanner - Rewritten in Rust"
+
+[[bin]]
+name = "SC_AntiCheat"
+path = "src/main.rs"
+
+[dependencies]
+santa_core = { path = "..", package = "santa_core_prog_api" }
+sysinfo = "0.30"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.11", features = ["blocking", "json", "rustls-tls"], default-features = false }
+regex = "1"
+walkdir = "2"
+chrono = "0.4"
+rusqlite = { version = "0.31", features = ["bundled"] }
+zip = "0.6"
+whoami = "1.4"
+dirs = "5.0"
+winapi = { version = "0.3", features = ["winuser", "winbase", "processthreadsapi", "memoryapi", "handleapi", "sysinfoapi", "winreg", "tlhelp32"] }
+encoding_rs = "0.8.35"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
